@@ -1,0 +1,11 @@
+ref_claim_id,policy_type,claim_description,claim_amount,decision,outcome_reason,similarity_score
+REF001,Car Insurance,Car hit divider during heavy rain - skid damage,8000,Approved,Weather-related accident; within coverage,0.92
+REF002,Car Insurance,Rear-end collision at traffic light - frame damage,12000,Approved,Clear third-party fault; documented,0.88
+REF003,Health Insurance,Emergency appendix surgery - hospitalization 3 days,18000,Approved,Legitimate emergency; within limits,0.95
+REF004,Health Insurance,Broken arm - X-rays; surgery; follow-up treatment,7500,Approved,Covered injury; complete documentation,0.90
+REF005,Travel Insurance,Trip canceled due to sudden death in family,4500,Approved,Valid cancellation reason; proper documentation,0.93
+REF006,Car Insurance,Accident during heavy speeding 90km/h in 50km/h zone,15000,Rejected,Gross negligence - excluded from coverage,0.89
+REF007,Car Insurance,Damage claim but no police report filed and vague description,20000,Rejected,Insufficient evidence; suspicious pattern,0.85
+REF008,Health Insurance,Cosmetic surgery claim nose job,12000,Rejected,Cosmetic procedure - not covered,0.98
+REF009,Travel Insurance,Trip cancellation due to pre-existing medical condition,5000,Rejected,Pre-existing condition exclusion applies,0.91
+REF010,Car Insurance,Damage from mechanical failure engine breakdown,8000,Rejected,Mechanical failure - not covered,0.87

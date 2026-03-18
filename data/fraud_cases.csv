@@ -1,0 +1,7 @@
+fraud_case_id,policy_type,case_description,claim_amount,fraud_type,similar_patterns,outcome,confidence_score
+FRAUD001,Car Insurance,Customer claimed $50k damage but inspection showed $5k actual damage,50000,Inflated damage claim,Exaggerated quotes; vague description,Confirmed Fraud,0.95
+FRAUD002,Car Insurance,Claimed accident on date when car was serviced at garage,30000,False incident,Timing inconsistencies; no police report,Confirmed Fraud,0.92
+FRAUD003,Health Insurance,Multiple claims for same treatment from different hospitals,15000,Duplicate claims,Multiple submissions; overlapping dates,Confirmed Fraud,0.88
+FRAUD004,Car Insurance,Staged accident with multiple vehicles coordinated story,75000,Insurance scam ring,Similar claimants; same location,Confirmed Fraud,0.97
+FRAUD005,Travel Insurance,Claimed trip cancellation but photos show person at destination,8000,False claim,Social media evidence; contradictory documents,Confirmed Fraud,0.94
+FRAUD006,Health Insurance,Claimed surgery but medical records show outpatient treatment,25000,Misrepresentation,Documentation mismatch,Confirmed Fraud,0.90

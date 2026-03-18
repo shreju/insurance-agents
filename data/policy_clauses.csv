@@ -1,0 +1,13 @@
+clause_id,policy_type,clause_number,clause_title,clause_description,coverage_details,exclusions
+C001,Car Insurance,3.1,Collision Coverage,Covers damage from collision with another vehicle,Up to $50000,Hit and run; racing; DUI
+C002,Car Insurance,3.2,Accident Coverage,Covers damage from accidents own fault,Up to $50000,Intentional damage; mechanical failure
+C003,Car Insurance,4.1,Third Party Liability,Covers damage you cause to others,Up to $100000,Family members; intentional acts
+C004,Car Insurance,4.3,Negligence Exclusion,Excludes claims due to gross negligence,N/A,Reckless driving; speeding >100km/h
+C005,Car Insurance,5.1,Deductible,Customer pays this amount first,Deductible: $500,N/A
+H001,Health Insurance,2.1,Hospitalization,Covers inpatient hospital treatment,Up to $100000,Cosmetic surgery; alternative medicine
+H002,Health Insurance,2.2,Emergency Care,Covers emergency medical treatment,Up to $25000,Non-emergency treatments
+H003,Health Insurance,3.1,Pre-existing Conditions,Coverage after 24 months waiting period,Limited coverage,First 24 months after enrollment
+H004,Health Insurance,4.1,Maternity Coverage,Covers pregnancy and childbirth,Up to $30000,Complications from high-risk pregnancies
+T001,Travel Insurance,2.1,Trip Cancellation,Reimburses prepaid costs if trip canceled,Up to $5000,Cancellations due to pre-existing conditions
+T002,Travel Insurance,2.2,Medical Emergency,Covers medical emergencies abroad,Up to $50000,Treatment for pre-existing conditions
+T003,Travel Insurance,3.1,Baggage Loss,Covers lost or delayed baggage,Up to $2500,Valuables like jewelry and electronics
